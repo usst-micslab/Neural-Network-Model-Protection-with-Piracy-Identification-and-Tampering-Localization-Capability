@@ -1,0 +1,19 @@
+# Estimated from source imports. Python 3.8 is recommended.
+# Install the PyTorch build that matches your CUDA version if this wheel set is not suitable.
+torch>=1.10,<2.3
+torchvision>=0.11,<0.18
+
+numpy>=1.21,<2.0
+pandas>=1.3
+Pillow>=8.0
+matplotlib>=3.4
+seaborn>=0.11
+scikit-learn>=1.0
+einops>=0.4
+timm>=0.6
+tqdm>=4.60
+
+# Used by legacy VGG/tampering baseline code under tampering_test_model/cifar10-vgg16-master.
+# Newer standalone Keras versions may break old imports such as keras.engine.Model.
+tensorflow>=2.6,<2.14
+keras>=2.6,<2.14

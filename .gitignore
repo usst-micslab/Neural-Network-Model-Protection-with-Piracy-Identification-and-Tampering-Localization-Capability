@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Large datasets, trained models, and generated artifacts
+data/*
+!data/**/
+!data/**/.gitkeep
+
+models/*
+!models/**/
+!models/**/.gitkeep
+
+temp/*
+!temp/**/
+!temp/**/.gitkeep
+
+test_result/*
+!test_result/**/
+!test_result/**/.gitkeep
+
+tampering_test_model/**/trained_models/*
+!tampering_test_model/**/trained_models/**/
+!tampering_test_model/**/trained_models/**/.gitkeep
+
+tampering_test_model/**/outputs/*
+!tampering_test_model/**/outputs/**/
+!tampering_test_model/**/outputs/**/.gitkeep
+
+tampering_test_model/**/bak/*
+!tampering_test_model/**/bak/**/
+!tampering_test_model/**/bak/**/.gitkeep
+
+# Model weights, archives, and experiment outputs
+*.pkl
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.csv
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+
+# Local notes
+代码注释.txt
